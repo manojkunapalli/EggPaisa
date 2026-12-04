@@ -203174,6 +203174,8 @@ date,zone,type,price
 2026-12-03,Patna,prevailing,655
 2026-12-03,Ranchi (CC),prevailing,652
 2026-12-03,Varanasi (CC),prevailing,652
+2026-12-04,Ahmedabad,suggested,610
+2026-12-04,Ajmer,suggested,605
 2026-12-04,Barwala,suggested,593
 2026-12-04,Bengaluru (CC),suggested,615
 2026-12-04,Brahmapur (OD),suggested,620
@@ -203191,12 +203193,17 @@ date,zone,type,price
 2026-12-04,Namakkal,suggested,550
 2026-12-04,Pune,suggested,640
 2026-12-04,Raipur,suggested,601
+2026-12-04,Surat,suggested,630
 2026-12-04,Vijayawada,suggested,630
 2026-12-04,Vizag,suggested,605
 2026-12-04,W.Godavari,suggested,595
+2026-12-04,Warangal,suggested,582
 2026-12-04,Allahabad (CC),prevailing,681
+2026-12-04,Indore (CC),prevailing,610
 2026-12-04,Kanpur (CC),prevailing,671
 2026-12-04,Luknow (CC),prevailing,667
+2026-12-04,Muzaffurpur (CC),prevailing,655
 2026-12-04,Nagpur,prevailing,665
+2026-12-04,Patna,prevailing,655
 2026-12-04,Ranchi (CC),prevailing,652
 2026-12-04,Varanasi (CC),prevailing,652
