@@ -203558,6 +203558,7 @@ date,zone,type,price
 2026-12-15,Delhi (CC),suggested,692
 2026-12-15,E.Godavari,suggested,620
 2026-12-15,Hospet,suggested,580
+2026-12-15,Hyderabad,suggested,605
 2026-12-15,Jabalpur,suggested,645
 2026-12-15,Kolkata (WB),suggested,685
 2026-12-15,Ludhiana,suggested,632
@@ -203581,3 +203582,9 @@ date,zone,type,price
 2026-12-15,Patna,prevailing,700
 2026-12-15,Ranchi (CC),prevailing,667
 2026-12-15,Varanasi (CC),prevailing,690
+2026-12-16,Ahmedabad,suggested,630
+2026-12-16,Chennai (CC),suggested,645
+2026-12-16,Chittoor,suggested,638
+2026-12-16,Namakkal,suggested,575
+2026-12-16,Surat,suggested,650
+2026-12-16,Vizag,suggested,625
