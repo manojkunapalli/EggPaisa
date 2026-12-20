@@ -203684,6 +203684,7 @@ date,zone,type,price
 2026-12-18,Patna,prevailing,720
 2026-12-18,Ranchi (CC),prevailing,700
 2026-12-18,Varanasi (CC),prevailing,710
+2026-12-19,Ahmedabad,suggested,660
 2026-12-19,Ajmer,suggested,670
 2026-12-19,Barwala,suggested,668
 2026-12-19,Bengaluru (CC),suggested,670
@@ -203701,6 +203702,7 @@ date,zone,type,price
 2026-12-19,Namakkal,suggested,605
 2026-12-19,Pune,suggested,701
 2026-12-19,Raipur,suggested,653
+2026-12-19,Surat,suggested,670
 2026-12-19,Vijayawada,suggested,690
 2026-12-19,Vizag,suggested,650
 2026-12-19,W.Godavari,suggested,650
@@ -203715,3 +203717,37 @@ date,zone,type,price
 2026-12-19,Patna,prevailing,730
 2026-12-19,Ranchi (CC),prevailing,710
 2026-12-19,Varanasi (CC),prevailing,719
+2026-12-20,Ahmedabad,suggested,670
+2026-12-20,Ajmer,suggested,680
+2026-12-20,Barwala,suggested,679
+2026-12-20,Bengaluru (CC),suggested,680
+2026-12-20,Brahmapur (OD),suggested,690
+2026-12-20,Chennai (CC),suggested,685
+2026-12-20,Chittoor,suggested,678
+2026-12-20,Delhi (CC),suggested,733
+2026-12-20,E.Godavari,suggested,660
+2026-12-20,Hospet,suggested,620
+2026-12-20,Hyderabad,suggested,655
+2026-12-20,Jabalpur,suggested,690
+2026-12-20,Kolkata (WB),suggested,725
+2026-12-20,Ludhiana,suggested,673
+2026-12-20,Mumbai (CC),suggested,710
+2026-12-20,Mysuru,suggested,685
+2026-12-20,Namakkal,suggested,615
+2026-12-20,Pune,suggested,711
+2026-12-20,Raipur,suggested,665
+2026-12-20,Surat,suggested,680
+2026-12-20,Vijayawada,suggested,700
+2026-12-20,Vizag,suggested,660
+2026-12-20,W.Godavari,suggested,660
+2026-12-20,Warangal,suggested,655
+2026-12-20,Allahabad (CC),prevailing,725
+2026-12-20,Bhopal,prevailing,710
+2026-12-20,Indore (CC),prevailing,680
+2026-12-20,Kanpur (CC),prevailing,728
+2026-12-20,Luknow (CC),prevailing,750
+2026-12-20,Muzaffurpur (CC),prevailing,740
+2026-12-20,Nagpur,prevailing,690
+2026-12-20,Patna,prevailing,740
+2026-12-20,Ranchi (CC),prevailing,720
+2026-12-20,Varanasi (CC),prevailing,729
