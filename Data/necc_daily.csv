@@ -203891,11 +203891,13 @@ date,zone,type,price
 2026-12-25,Ahmedabad,suggested,650
 2026-12-25,Ajmer,suggested,625
 2026-12-25,Barwala,suggested,622
+2026-12-25,Bengaluru (CC),suggested,665
 2026-12-25,Brahmapur (OD),suggested,660
 2026-12-25,Chennai (CC),suggested,665
 2026-12-25,Chittoor,suggested,658
 2026-12-25,Delhi (CC),suggested,695
 2026-12-25,E.Godavari,suggested,645
+2026-12-25,Hospet,suggested,605
 2026-12-25,Hyderabad,suggested,640
 2026-12-25,Jabalpur,suggested,670
 2026-12-25,Kolkata (WB),suggested,700
@@ -204059,11 +204061,13 @@ date,zone,type,price
 2026-12-30,Ahmedabad,suggested,625
 2026-12-30,Ajmer,suggested,625
 2026-12-30,Barwala,suggested,622
+2026-12-30,Bengaluru (CC),suggested,665
 2026-12-30,Brahmapur (OD),suggested,640
 2026-12-30,Chennai (CC),suggested,645
 2026-12-30,Chittoor,suggested,638
 2026-12-30,Delhi (CC),suggested,665
 2026-12-30,E.Godavari,suggested,615
+2026-12-30,Hospet,suggested,605
 2026-12-30,Hyderabad,suggested,610
 2026-12-30,Jabalpur,suggested,630
 2026-12-30,Kolkata (WB),suggested,685
@@ -204088,3 +204092,36 @@ date,zone,type,price
 2026-12-30,Patna,prevailing,675
 2026-12-30,Ranchi (CC),prevailing,667
 2026-12-30,Varanasi (CC),prevailing,681
+2026-12-31,Ahmedabad,suggested,630
+2026-12-31,Ajmer,suggested,610
+2026-12-31,Barwala,suggested,622
+2026-12-31,Bengaluru (CC),suggested,665
+2026-12-31,Brahmapur (OD),suggested,640
+2026-12-31,Chennai (CC),suggested,645
+2026-12-31,Chittoor,suggested,638
+2026-12-31,Delhi (CC),suggested,665
+2026-12-31,E.Godavari,suggested,615
+2026-12-31,Hospet,suggested,605
+2026-12-31,Hyderabad,suggested,610
+2026-12-31,Jabalpur,suggested,630
+2026-12-31,Kolkata (WB),suggested,685
+2026-12-31,Ludhiana,suggested,607
+2026-12-31,Mysuru,suggested,650
+2026-12-31,Namakkal,suggested,600
+2026-12-31,Pune,suggested,660
+2026-12-31,Raipur,suggested,615
+2026-12-31,Surat,suggested,635
+2026-12-31,Vijayawada,suggested,630
+2026-12-31,Vizag,suggested,625
+2026-12-31,W.Godavari,suggested,615
+2026-12-31,Warangal,suggested,612
+2026-12-31,Allahabad (CC),prevailing,700
+2026-12-31,Bhopal,prevailing,630
+2026-12-31,Indore (CC),prevailing,630
+2026-12-31,Kanpur (CC),prevailing,667
+2026-12-31,Luknow (CC),prevailing,690
+2026-12-31,Muzaffurpur (CC),prevailing,665
+2026-12-31,Nagpur,prevailing,630
+2026-12-31,Patna,prevailing,665
+2026-12-31,Ranchi (CC),prevailing,667
+2026-12-31,Varanasi (CC),prevailing,681
