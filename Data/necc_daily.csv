@@ -203690,7 +203690,7 @@ date,zone,type,price
 2026-12-19,Bengaluru (CC),suggested,670
 2026-12-19,Brahmapur (OD),suggested,680
 2026-12-19,Chennai (CC),suggested,675
-2026-12-19,Chittoor,suggested,658
+2026-12-19,Chittoor,suggested,668
 2026-12-19,Delhi (CC),suggested,710
 2026-12-19,E.Godavari,suggested,650
 2026-12-19,Hospet,suggested,610
@@ -204094,7 +204094,7 @@ date,zone,type,price
 2026-12-30,Varanasi (CC),prevailing,681
 2026-12-31,Ahmedabad,suggested,630
 2026-12-31,Ajmer,suggested,610
-2026-12-31,Barwala,suggested,622
+2026-12-31,Barwala,suggested,590
 2026-12-31,Bengaluru (CC),suggested,665
 2026-12-31,Brahmapur (OD),suggested,640
 2026-12-31,Chennai (CC),suggested,645
@@ -204125,3 +204125,32 @@ date,zone,type,price
 2026-12-31,Patna,prevailing,665
 2026-12-31,Ranchi (CC),prevailing,667
 2026-12-31,Varanasi (CC),prevailing,681
+2027-01-01,Ajmer,suggested,600
+2027-01-01,Barwala,suggested,590
+2027-01-01,Bengaluru (CC),suggested,665
+2027-01-01,Brahmapur (OD),suggested,640
+2027-01-01,Chennai (CC),suggested,645
+2027-01-01,Chittoor,suggested,638
+2027-01-01,Delhi (CC),suggested,665
+2027-01-01,E.Godavari,suggested,615
+2027-01-01,Hospet,suggested,605
+2027-01-01,Jabalpur,suggested,610
+2027-01-01,Kolkata (WB),suggested,685
+2027-01-01,Ludhiana,suggested,607
+2027-01-01,Mumbai (CC),suggested,660
+2027-01-01,Mysuru,suggested,650
+2027-01-01,Pune,suggested,660
+2027-01-01,Raipur,suggested,620
+2027-01-01,Vijayawada,suggested,630
+2027-01-01,W.Godavari,suggested,615
+2027-01-01,Warangal,suggested,612
+2027-01-01,Allahabad (CC),prevailing,700
+2027-01-01,Bhopal,prevailing,630
+2027-01-01,Indore (CC),prevailing,620
+2027-01-01,Kanpur (CC),prevailing,667
+2027-01-01,Luknow (CC),prevailing,690
+2027-01-01,Muzaffurpur (CC),prevailing,655
+2027-01-01,Nagpur,prevailing,630
+2027-01-01,Patna,prevailing,655
+2027-01-01,Ranchi (CC),prevailing,667
+2027-01-01,Varanasi (CC),prevailing,681
