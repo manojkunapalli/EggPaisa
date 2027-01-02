@@ -204126,7 +204126,7 @@ date,zone,type,price
 2026-12-31,Ranchi (CC),prevailing,667
 2026-12-31,Varanasi (CC),prevailing,681
 2027-01-01,Ajmer,suggested,600
-2027-01-01,Barwala,suggested,590
+2027-01-01,Barwala,suggested,570
 2027-01-01,Bengaluru (CC),suggested,665
 2027-01-01,Brahmapur (OD),suggested,640
 2027-01-01,Chennai (CC),suggested,645
@@ -204139,9 +204139,11 @@ date,zone,type,price
 2027-01-01,Ludhiana,suggested,607
 2027-01-01,Mumbai (CC),suggested,660
 2027-01-01,Mysuru,suggested,650
+2027-01-01,Namakkal,suggested,600
 2027-01-01,Pune,suggested,660
 2027-01-01,Raipur,suggested,620
 2027-01-01,Vijayawada,suggested,630
+2027-01-01,Vizag,suggested,625
 2027-01-01,W.Godavari,suggested,615
 2027-01-01,Warangal,suggested,612
 2027-01-01,Allahabad (CC),prevailing,700
@@ -204154,3 +204156,37 @@ date,zone,type,price
 2027-01-01,Patna,prevailing,655
 2027-01-01,Ranchi (CC),prevailing,667
 2027-01-01,Varanasi (CC),prevailing,681
+2027-01-02,Ahmedabad,suggested,630
+2027-01-02,Ajmer,suggested,570
+2027-01-02,Barwala,suggested,570
+2027-01-02,Bengaluru (CC),suggested,635
+2027-01-02,Brahmapur (OD),suggested,610
+2027-01-02,Chennai (CC),suggested,615
+2027-01-02,Chittoor,suggested,608
+2027-01-02,Delhi (CC),suggested,645
+2027-01-02,E.Godavari,suggested,615
+2027-01-02,Hospet,suggested,575
+2027-01-02,Hyderabad,suggested,580
+2027-01-02,Jabalpur,suggested,590
+2027-01-02,Kolkata (WB),suggested,660
+2027-01-02,Ludhiana,suggested,590
+2027-01-02,Mumbai (CC),suggested,660
+2027-01-02,Mysuru,suggested,637
+2027-01-02,Namakkal,suggested,570
+2027-01-02,Pune,suggested,660
+2027-01-02,Raipur,suggested,620
+2027-01-02,Surat,suggested,635
+2027-01-02,Vijayawada,suggested,630
+2027-01-02,Vizag,suggested,625
+2027-01-02,W.Godavari,suggested,615
+2027-01-02,Warangal,suggested,582
+2027-01-02,Allahabad (CC),prevailing,667
+2027-01-02,Bhopal,prevailing,610
+2027-01-02,Indore (CC),prevailing,610
+2027-01-02,Kanpur (CC),prevailing,667
+2027-01-02,Luknow (CC),prevailing,667
+2027-01-02,Muzaffurpur (CC),prevailing,640
+2027-01-02,Nagpur,prevailing,630
+2027-01-02,Patna,prevailing,640
+2027-01-02,Ranchi (CC),prevailing,657
+2027-01-02,Varanasi (CC),prevailing,662
